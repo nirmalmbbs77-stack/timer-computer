@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">Pulse Timer</string>
+    <string name="cd_app_logo">Pulse Timer dial</string>
+    <string name="mode_stopwatch">Stopwatch</string>
+    <string name="mode_countdown">Countdown</string>
+    <string name="action_start">Start</string>
+    <string name="action_stop">Stop</string>
+    <string name="action_reset">Reset</string>
+    <string name="status_ready">Ready</string>
+    <string name="status_running">Running</string>
+    <string name="status_paused">Paused</string>
+    <string name="status_finished">Complete</string>
+    <string name="presets_label">Quick Presets</string>
+    <string name="preset_custom">Custom</string>
+    <string name="custom_dialog_title">Set Countdown Duration</string>
+    <string name="custom_minutes_label">Minutes</string>
+    <string name="custom_seconds_label">Seconds</string>
+    <string name="dialog_confirm">Set</string>
+    <string name="dialog_cancel">Cancel</string>
+    <string name="tap_to_edit_duration">Tap time to set duration</string>
+</resources>
